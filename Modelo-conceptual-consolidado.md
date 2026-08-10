@@ -1,4 +1,4 @@
-# <img width="1136" height="613" alt="Final UML" src="https://github.com/user-attachments/assets/5640f053-c31e-4d15-9a2a-933fd6be5ef5" 
+# <img width="1129" height="598" alt="Final UML pet adoptation" src="https://github.com/user-attachments/assets/0e8f3ff7-6c6c-41c3-9e04-78625f8aeea7" />
 
 **Glosario de términos**
 
