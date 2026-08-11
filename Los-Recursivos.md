@@ -1,10 +1,16 @@
 Integrantes:
 
 Avila Trujillo Juan Esteban
+
 Gomez Ceron Juan Felipe
+
 Lozano Nieto David Alejandro
+
 Ojeda Veloza Amaury Alejandro
+
 Santos Alvarez Brayan David
+
+
 Reglas del equipo:
 
 Cada persona llegará puntualmente a todas las clases (si va a faltar por alguna razón notificar)
