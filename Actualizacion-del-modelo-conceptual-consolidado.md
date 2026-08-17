@@ -1,5 +1,6 @@
 <img width="1356" height="813" alt="modeloconceptualactualizado" src="https://github.com/user-attachments/assets/b5c2ab48-1198-494a-a073-987f31b53974" />
 
+### Imágen realizada con Plant UML
 # Patrón de Diseño: Strategy — Proceso de Adopción
 
 Para aplicar el patrón de diseño de Strategy evidenciamos que el proceso de adopción no es siempre igual: puede ser un caso estándar, uno urgente, o uno con una mascota con necesidades especiales. Cada uno de estos casos requiere un tratamiento distinto, pero todos comparten la misma acción de fondo, que es procesar una adopción.
