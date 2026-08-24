@@ -14,4 +14,4 @@
 ## Actualizaciones del modelo conceptual consolidado
 
 - [Actualización del modelo conceptual consolidado](Actualizacion-del-modelo-conceptual-consolidado)
-- [Modelo conceptual con patrón Observer](Modelo-conceptual-con-patrón-Observer)
+- [Modelo conceptual actualizado Observer](Modelo-conceptual-actualizado-Observer)
