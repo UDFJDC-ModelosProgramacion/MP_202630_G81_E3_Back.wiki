@@ -1,4 +1,6 @@
-# Modelo conceptual con patrón Observer
+
+<img width="1321" height="827" alt="image" src="https://github.com/user-attachments/assets/52f624dd-11f0-4637-b70f-06600b8ad164" />
+### Imágen realizada con plant UML
 
 ## Observer — Notificaciones de Adopción
 
@@ -19,6 +21,18 @@ Con esto, el sujeto ya no necesita saber si quien está observando es un adoptan
 
 La clase "Notification" pasaría a ser el resultado de que un observador reaccionó a un aviso del sujeto — no el mecanismo de aviso en sí. El Observer es lo que dispara la creación de la notificación, no la notificación misma.
 
+## Cambios realizados
+La responsabilidad de algunas clases fue modificada, la clase "INotifiable" fue agregada, es una nueva interfaz que deben cumplir todas las clases que quieran enterarse cuando algo cambia en una adopción.
+Su función es que Adoption pueda hablarle a cualquier observador sin saber si del otro lado hay un Adopter, un Veterinarian o, en el futuro, cualquier otra clase. Mientras esa clase implemente update(), Adoption puede notificarla.
 
+Adopter y Veterinarian — ahora implementan INotifiable cada una debe tener su propia versión de update(message).
 
+- Adopter.update() podría, por ejemplo, generar una Notification para que el adoptante la vea en la app cuando su adopción cambia de estado.
+- Veterinarian.update() podría registrar internamente que debe revisar el caso, o generar un recordatorio de seguimiento.
+
+Adoption — ahora actúa como sujeto (Subject)
+
+- observers (atributo): una lista donde guarda a todos los INotifiable interesados en esa adopción — normalmente el Adopter y el Veterinarian asignados.
+- addObserver() / removeObserver(): métodos para inscribir o quitar observadores de esa lista, típicamente cuando se crea la adopción o se reasigna un veterinario.
+- notifyObservers(): recorre la lista de observadores y le llama update() a cada uno. Se invoca internamente cada vez que cambia el status de la adopción (por ejemplo, de "en trámite" a "completada").
 
