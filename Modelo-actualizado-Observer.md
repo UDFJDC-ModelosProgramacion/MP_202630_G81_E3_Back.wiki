@@ -1,0 +1,1 @@
+# Modelo conceptual con patrón Observer
