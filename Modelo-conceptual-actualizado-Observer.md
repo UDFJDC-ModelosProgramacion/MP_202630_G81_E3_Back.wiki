@@ -1,6 +1,6 @@
 # Modelo conceptual con patrón Observer
 
-##Observer — Notificaciones de Adopción
+## Observer — Notificaciones de Adopción
 
 Hay varios eventos en el sistema que interesan a más de una persona a la vez:
 
