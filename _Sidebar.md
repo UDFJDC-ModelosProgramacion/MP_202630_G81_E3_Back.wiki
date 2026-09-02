@@ -15,3 +15,6 @@
 
 - [Actualización del modelo conceptual consolidado](Actualizacion-del-modelo-conceptual-consolidado)
 - [Modelo conceptual actualizado Observer](Modelo-conceptual-actualizado-Observer)
+
+## Entidades
+- [Asignación de entidades](Asignación-de-entidades)
