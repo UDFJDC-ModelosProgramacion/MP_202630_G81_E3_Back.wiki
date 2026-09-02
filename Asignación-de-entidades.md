@@ -1,30 +1,12 @@
 # Entidades asignadas 
 ## Responsables de la implementación
 
-| Responsable | Entidades |
-|---|---|
-| **Juan Felipe Gómez** | `Shelter`, `CaseDevolution`, `ShelterAdministrator` |
-| **Juan Ávila** | `Pet`, `VaccinationRegistration`, `Breed` |
-| **Amaury Ojeda** | `Adoption`, `AdoptionRequirement`, `AdoptionContract` |
-| **Brayan Santos** | `Adopter`, `Review`, `Notification` |
-| **David Lozano** | `Veterinarian`, `EventCalendar`, `CoexistenceTest` |
+|## Responsables de la implementación
 
-## Responsables de la implementación
-
-| Entidad | Responsable de la implementación |
-|---|---|
-| `Shelter` | Juan Felipe Gómez |
-| `CaseDevolution` | Juan Felipe Gómez |
-| `ShelterAdministrator` | Juan Felipe Gómez |
-| `Pet` | Juan Ávila |
-| `VaccinationRegistration` | Juan Ávila |
-| `Breed` | Juan Ávila |
-| `Adoption` | Amaury Ojeda |
-| `AdoptionRequirement` | Amaury Ojeda |
-| `AdoptionContract` | Amaury Ojeda |
-| `Adopter` | Brayan Santos |
-| `Review` | Brayan Santos |
-| `Notification` | Brayan Santos |
-| `Veterinarian` | David Lozano |
-| `EventCalendar` | David Lozano |
-| `CoexistenceTest` | David Lozano |
+| Responsable | Entidades | Justificación |
+|---|---|---|
+| **Juan Felipe Gómez** | `Shelter`, `CaseDevolution`, `ShelterAdministrator` | **Shelter:** Guarda los datos del refugio: `name` y `city`. Es entidad porque es la raíz del sistema; de ella cuelgan las mascotas, veterinarios y eventos que administra. Necesita persistirse de forma independiente para poder referenciarse desde múltiples relaciones (`pets`, `veterinarians`, `events`).<br><br>**CaseDevolution:** Guarda `date` y `reason` de una devolución de mascota. Se modela aparte de `Adoption` porque representa un evento distinto en el tiempo y necesita su propio historial: quién devolvió, cuándo y por qué, sin sobrescribir los datos originales de la adopción.<br><br>**ShelterAdministrator:** Guarda `name`, `email` y `role` de la persona que gestiona el refugio. Se eligió como entidad porque las acciones de `IShelterAdministration` necesitan un responsable trazable. |
+| **Juan Ávila** | `Pet`, `VaccinationRegistration`, `Breed` | **Pet:** Guarda `name`, `species` y `status` de cada mascota. Es el objeto central del dominio: casi todas las demás entidades (vacunas, adopciones, revisiones) dependen de una mascota específica, por lo que necesita identidad propia y persistencia independiente.<br><br>**VaccinationRegistration:** Guarda el `vaccine` aplicado. Se separa de `Pet` porque una mascota tiene múltiples vacunas a lo largo del tiempo (`0..*`), y cada registro necesita existir como un evento individual con su propia fecha e historial.<br><br>**Breed:** Guarda `name`, `species` y opcionalmente `averageLifeSpan`. Se separa de `Pet` para no repetir el mismo texto en cada registro de mascota. Al normalizarlo en su propia tabla se evita inconsistencia de datos y permite realizar búsquedas y filtros por raza de forma eficiente (`findByBreed`). |
+| **Amaury Ojeda** | `Adoption`, `AdoptionRequirement`, `AdoptionContract` | **Adoption:** Guarda `date`, `status`, la estrategia utilizada (`strategy`) y la lista de observadores (`observers`). Es el corazón del negocio: conecta `Adopter` con `Pet`, aplica el patrón Strategy para decidir cómo procesar la adopción y notifica a los observadores. Necesita ser su propia entidad porque tiene ciclo de vida, estado y comportamiento propios.<br><br>**AdoptionRequirement:** Guarda `description`, `fulfilled` y `documentUrl`. Se modela aparte porque una adopción puede tener varios requisitos (`0..*`) que se cumplen de forma independiente y en momentos distintos. Esto permite rastrear el progreso de cada requisito por separado.<br><br>**AdoptionContract:** Guarda `signedDate`, `terms` y `signatureAdopter`. Se separa de `Adoption` porque representa el cierre formal del proceso, con su propia fecha de firma y contenido. |
+| **Brayan Santos** | `Adopter`, `Review`, `Notification` | **Adopter:** Guarda `name` y `phone` de la persona que adopta. Es entidad porque un mismo adoptante puede tener múltiples solicitudes o adopciones a lo largo del tiempo (`requests 0..*`) y necesita identidad propia para dar seguimiento (`followUps`) y asociar reviews.<br><br>**Review:** Guarda `comments` y `score`. Se separa de `Adopter` y `Adoption` porque una adopción puede tener varias reseñas (`0..*`), cada una con su propio autor y momento.<br><br>**Notification:** Guarda `content` y `date`. Se modela como entidad independiente porque implementa el patrón Observer: cada notificación es un evento generado dinámicamente que debe quedar registrado con su propio historial. |
+| **David Lozano** | `Veterinarian`, `EventCalendar`, `CoexistenceTest` | **Veterinarian:** Guarda `name` y `speciality`. Es entidad porque un veterinario atiende múltiples mascotas y participa en múltiples registros de vacunación y eventos (`0..*`), por lo que necesita existir de forma independiente para poder ser referenciado desde varias relaciones.<br><br>**EventCalendar:** Guarda `type` y `date`. Se separa de `Shelter` porque un refugio programa múltiples eventos (`0..*`) a lo largo del tiempo, cada uno con su propio tipo y fecha.<br><br>**CoexistenceTest:** Guarda `startDate` y `result`. Se modela aparte de `Adoption` porque es una prueba de convivencia que ocurre en un momento específico del proceso y produce un resultado propio que debe quedar registrado independientemente del estado general de la adopción. |
