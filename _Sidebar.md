@@ -20,3 +20,6 @@
 ## Entidades
 - [Asignación de entidades](Asignación-de-entidades)
 - [Entidades en base de datos](Entidades-en-base-de-datos)
+
+## Lógica de negocio
+- [Reglas de negocio](Reglas-de-negocio)
