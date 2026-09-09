@@ -19,3 +19,4 @@
 
 ## Entidades
 - [Asignación de entidades](Asignación-de-entidades)
+- [Entidades en base de datos](Entidades-en-base-de-datos)
