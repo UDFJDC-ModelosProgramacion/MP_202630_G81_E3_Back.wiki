@@ -20,7 +20,7 @@
 
 ## Entities
 - [Entity Assignment](Entity-Assignment)
-- [Entidades en base de datos](Entidades-en-base-de-datos)
+- [Database Entities](Database-Entities)
 
-## Lógica de negocio
-- [Reglas del negocio](Reglas-del-negocio)
+## Business Logic 
+- [Business Rules](Business-Rules)
