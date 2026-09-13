@@ -1,6 +1,7 @@
 ## Release
 - [Los Recursivos](Los-Recursivos)
-## Modelos conceptuales
+
+## Conceptual Models
 
 - [UML Juan Esteban Ávila](UML-Juan-Esteban-Ávila)
 - [UML Brayan Santos](UML-Brayan-Santos)
