@@ -10,7 +10,7 @@
 
 ## Consolidated Conceptual Model
 
-- [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
+- Consolidated Conceptual Model
 
 ## Actualizaciones del modelo conceptual consolidado
 
