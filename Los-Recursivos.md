@@ -1,19 +1,18 @@
-Integrantes:
+**Team Members:**
 
-- Avila Trujillo Juan Esteban
-- Gomez Ceron Juan Felipe
-- Lozano Nieto David Alejandro
-- Ojeda Veloza Amaury Alejandro
-- Santos Alvarez Brayan David
+* Avila Trujillo Juan Esteban
+* Gomez Ceron Juan Felipe
+* Lozano Nieto David Alejandro
+* Ojeda Veloza Amaury Alejandro
+* Santos Alvarez Brayan David
 
+**Team Rules:**
 
-Reglas del equipo:
+1. Each team member must arrive on time to all classes. If someone is unable to attend for any reason, they must notify the team in advance.
+2. Establish schedules for working together and make sure to follow those schedules appropriately.
+3. Each team member must submit their assigned activities complete, reviewed, and with the required level of quality.
+4. Contribute ideas, knowledge, and proposals throughout the development of the project.
+5. Each team member will be responsible for the tasks assigned to them and must complete them within the agreed-upon deadline.
+6. The team will maintain constant and respectful communication through the agreed-upon communication channel, reporting any difficulties or problems.
 
-1. Cada persona llegará puntualmente a todas las clases (si va a faltar por alguna razón notificar)
-2. Establecimiento de horarios para trabajar en conjunto y cumplir esos horarios adecuadamente
-3. Cada integrante debe entregar sus actividades completas, revisadas y con la calidad necesaria
-4. Aportar ideas, conocimientos y propuestas durante el desarrollo del proyecto
-5. Cada miembro será responsable de las tareas que se le asignen y deberá cumplirlas dentro del plazo acordado
-6. El equipo mantendrá una comunicación constante y respetuosa mediante el medio acordado, informando cualquier dificultad o problema
-
-Lider del grupo: Juan Gomez
+**Team Leader:** Juan Gomez
