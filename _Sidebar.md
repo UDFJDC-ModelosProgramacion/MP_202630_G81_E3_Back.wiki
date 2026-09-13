@@ -8,7 +8,7 @@
 - [UML Amaury Ojeda](UML-Amaury-Ojeda)
 - [UML Juan Gomez](UML-Juan-Felipe-Gomez)
 
-## Modelo conceptual consolidado
+## Consolidated Conceptual Model
 
 - [Modelo conceptual consolidado](Modelo-conceptual-consolidado)
 
