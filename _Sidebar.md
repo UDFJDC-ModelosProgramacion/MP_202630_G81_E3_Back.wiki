@@ -1,4 +1,4 @@
-## Lanzamiento
+## Release
 - [Los Recursivos](Los-Recursivos)
 ## Modelos conceptuales
 
@@ -12,13 +12,13 @@
 
 - [Consolidated Conceptual Model](Consolidated-Conceptual-Model)
 
-## Actualizaciones del modelo conceptual consolidado
+## Updates to the Consolidated Conceptual Model
 
 - [Updated Consolidated Conceptual Model](Updated-Consolidated-Conceptual-Model)
 - [Updated Conceptual Model — Observer](Updated-Conceptual-Model-—-Observer)
 
-## Entidades
-- [Asignación de entidades](Asignación-de-entidades)
+## Entities
+- [Entity Assignment](Entity-Assignment)
 - [Entidades en base de datos](Entidades-en-base-de-datos)
 
 ## Lógica de negocio
