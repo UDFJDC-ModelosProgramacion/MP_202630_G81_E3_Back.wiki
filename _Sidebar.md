@@ -24,5 +24,3 @@
 
 ## Business Logic 
 - [Business Rules](Business-Rules)
-## API Design
-- [Collections](Collections)
