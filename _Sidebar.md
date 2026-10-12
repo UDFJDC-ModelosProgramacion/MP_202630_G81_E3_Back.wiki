@@ -27,3 +27,7 @@
 
 ## Launch and Reflection ‐ Cycle 2
 - [Launch and Reflection](Launch-and-Reflection-‐-Cycle-2)
+
+## User Histories
+- [HU Design](HU-Design)
+- [HU Detail](HU-Detail)
